@@ -58,7 +58,7 @@ USDF addresses this architectural problem by separating sensor drivers from comm
 
 ## Architecture
 
-![Architecture_Diagram](Design_Artifacts\Architecture_Diagram.png)
+![Architecture_Diagram](Design_Artifacts/Architecture_Diagram.png)
 
 This is a conceptual view of the project's responsibilities; exact call paths and boot sequencing are defined by the implementation files.
 
@@ -112,7 +112,7 @@ Only one serial application should own a COM port at a time. Close VS Code Seria
 
 ## Python desktop dashboard
 
-![Dashboard_Demo](Design_Artifacts\dashboard_demo.png)
+![Dashboard_Demo](Design_Artifacts/dashboard_demo.png)
 
 The `dashboard/` folder is an optional host-side visual frontend. It does not replace or alter the embedded framework and does not introduce a separate telemetry protocol: it sends textual CLI commands over serial and interprets firmware responses.
 
